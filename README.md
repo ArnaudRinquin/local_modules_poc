@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** This project is no longer maintained and is kept for reference only. Issues and pull requests are not monitored.
+
 # local_modules usage Proof of Concept
 
 Just a proof of concept of using `local_modules` to solve the ["Better local require() paths"](https://gist.github.com/branneman/8048520) problem.
